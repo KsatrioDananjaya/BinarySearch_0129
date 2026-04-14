@@ -21,4 +21,8 @@ void input()
             cout << "\n[!] Jumlah elemen tidak boleh lebih dari 10. Coba lagi!\n";
         }
     }
+
+    cout << "\n===================================\n";
+    cout << "        Masukkan Jumlah Elemen       \n";
+    cout << "\n===================================\n";
 }
